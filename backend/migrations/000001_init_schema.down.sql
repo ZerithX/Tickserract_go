@@ -1,0 +1,13 @@
+DROP TABLE IF EXISTS tickets;
+DROP TABLE IF EXISTS payments;
+DROP TABLE IF EXISTS order_items;
+DROP TABLE IF EXISTS orders;
+DROP TABLE IF EXISTS ticket_tiers;
+DROP TABLE IF EXISTS events;
+DROP TABLE IF EXISTS users;
+
+DROP TYPE IF EXISTS user_role;
+DROP TYPE IF EXISTS event_status;
+DROP TYPE IF EXISTS order_status;
+DROP TYPE IF EXISTS payment_status;
+DROP TYPE IF EXISTS ticket_status;
